@@ -9,9 +9,11 @@ A free Android app that keeps you off your phone at prayer time and helps you cu
 
 ## [⬇️ حمّل استفِق · Download (55 MB)](https://github.com/sarrr5555/istafiq/releases/latest/download/Istafiq.apk)
 
+### [🌙 صفحة التحميل · Download page](https://sarrr5555.github.io/istafiq/)
+
 ### [▶️ شاهد الإعلان (٤٠ ثانية) · Watch the 40-second ad](https://github.com/sarrr5555/istafiq/releases/latest/download/Istafiq-ad.mp4)
 
-<img src="media/preview.gif" width="260" alt="ساعة ضاعت، ثم ثلاث ساعات / One hour gone, then three">
+<img src="media/preview.gif" width="260" alt="ساعة ضاعت، ثم اتنين، لحد عشرة / One hour gone, then two, up to ten">
 
 </div>
 
@@ -79,4 +81,4 @@ Use **Share Istafiq** inside the app, or let a friend scan the code below. A ⭐
 
 Quran text: tanzil.net. Mushaf pages: King Fahd Complex fonts. English translation: Saheeh International, published by Noor International Center, QuranEnc.com v1.1.2.
 
-SHA-256: `87047edaea8a87d342975ba20b3356fb7c136d71bbef1ebb1384b62743890b3c`
+SHA-256: `cd5256a23a25cf5bc5d082a1aa583fb3c2190cc26f62e881625333742c814c2d`
